@@ -6,7 +6,7 @@
 | slug        | string                                 | Slug of the Name             |
 | category    | @Category                              | Parent of the Post           |
 | user        | @User                                  | User of the Post             |
-| type        | enum:normal,sticky,announcement,global | Type of the Category         |
+| type        | enum:normal,sticky,announcement,global | Type of the Post             |
 | created_at  | int                                    | Date of creation of the Post |
 | updated_at  | int                                    | Date of update of the Post   |
 | deleted_at  | int                                    | Date of deletion of the Post |
