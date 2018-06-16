@@ -5,7 +5,7 @@
 | name        | string           | Name of the Category   |
 | slug        | string           | Slug of the Name       |
 | parent      | @Category        | Parent of the Category |
-| type        | enum:group|forum | Type of the Category   |
+| type        | enum:group,forum | Type of the Category   |
 
 ## Types
 - Group: Used to regroup multiple categories under same label
