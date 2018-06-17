@@ -5,3 +5,4 @@ Welcome to the Frugu website wiki!
 - [UserAuth](Entity---UserAuth)
 - [Category](Entity---Category)
 - [Post](Entity---Post)
+- [UserPost](Entity---UserPost)
