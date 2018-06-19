@@ -1,7 +1,7 @@
 # Structure
 | Column name | Type                           | Description            |
 | ----------- | ------------------------------ | ---------------------- |
-| id          | string                         | UUID (version 2)       |
+| id          | string                         | UUID (version 4)       |
 | name        | string                         | Name of the Category   |
 | slug        | string                         | Slug of the Name       |
 | parent      | @[Category](Entity---Category) | Parent of the Category |
