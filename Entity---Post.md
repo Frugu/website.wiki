@@ -1,7 +1,7 @@
 # Structure
 | Column name | Type                                         | Description                                         |
 | ----------- | -------------------------------------------- | --------------------------------------------------- |
-| id          | string                                       | UUID (version 2)                                    |
+| id          | string                                       | UUID (version 4)                                    |
 | name        | string                                       | Name of the Post                                    |
 | slug        | string                                       | Slug of the Name                                    |
 | category    | @[Category](Entity---Category)               | Parent of the Post                                  |
